@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SpaceObjects.lib/SpaceObjects.lib.csproj" />
+  <Project Path="SpaceObjects.test/SpaceObjects.test.csproj" Id="7a059c20-082f-4e18-b4f6-746b8582f8fe" />
+  <Project Path="SpaceSimGUI/SpaceSimGUI.csproj" Id="1e38f944-87b2-4a65-a211-07ed6d7d48ce" />
+</Solution>
